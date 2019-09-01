@@ -255,12 +255,14 @@ models:
                 start: "8GiB"
                 end: "100%"
                 encrypted: True
+                password: "your_password"
                 logicvolumes:
                    # your logic volume
                  
 ```
 If you use encryption these are the things you must do
 * encrypted must be set to True
+* a encryption password must be provided
 * filesystem must be luks
 * you must have logicvolumes setup
 
