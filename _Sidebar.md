@@ -26,6 +26,7 @@
 * [User](https://github.com/ODEX-TOS/tos-installer-backend/wiki/createUserStep)
 * [Bootloader](https://github.com/ODEX-TOS/tos-installer-backend/wiki/bootloaderStep)
 * [Packages](https://github.com/ODEX-TOS/tos-installer-backend/wiki/packageStep)
+* [Chroot](https://github.com/ODEX-TOS/tos-installer-backend/wiki/chrootStep)
 
 ## config
 * [General](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Config)
