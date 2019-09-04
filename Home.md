@@ -13,6 +13,7 @@ models:
           device: "/dev/sda" # can also be /dev/disk/by-uuid or a command in the form $(command here)
           size: "499G"
           gpt: true # is the partitiontable gpt or msdos (by default gpt if not set)
+          table: true # build a new partition table (by default true). If this is set to false the below partitions will be added to an exisiting partitiontable
           partitions:
             - partition:
                 name: "efi" # just a usefull name to assign a partitions
@@ -21,18 +22,25 @@ models:
                 start: "1MiB" # parted syntax for defining a location
                 end: "200MiB"
             - partition:
+                name: "boot" # just a usefull name to assign a partitions
+                mount: "/boot" # place to mount the partition
+                filesystem: "ext4" # type of filesystem as defined in model.models.partition.EFilesystem
+                start: "200MiB" # parted syntax for defining a location
+                end: "800MiB"
+            - partition:
                 name: "swap"
                 mount: "swap"
                 filesystem: "ext4"
-                start: "200MiB"
+                start: "800MiB"
                 end: "8GiB"
             - partition:
                 name: "root"
                 mount: "/"
                 filesystem: "luks"
                 start: "8GiB"
-                end: "100%"
+                end: "98%"
                 encrypted: True
+                password: "a"
                 logicvolumes:
                   - volume:
                       name: "root"
@@ -42,6 +50,20 @@ models:
                       name: "home"
                       size: "200G"
                       mountpoint: "/home"
+            - partition:
+                name: "offset"
+                mount: "/tmp"
+                filesystem: "ext4"
+                start: "97%"
+                end: "99%"
+                offset: 8 # set the partition number here. This means that partition number 5, 6 and 7 are configured elsewhere (eg a exisiting ubuntu install)
+            - partition:
+                name: "offset"
+                mount: "/proc"
+                filesystem: "ext4"
+                offset: 9 # all partition below the first offset need to be manually set to another number
+                resize: true # by default false. If this is true
+                size: "1GB" # a resize partition doesn't need a start or end. It only needs a new size set
   - chroots:
       - chroot:
           name: "alpha" # name of the user to chroot
@@ -79,7 +101,7 @@ models:
           file: "test.sh"
           command: |
             echo hello world
-            echo hello 2
+            echo hello 2 $USER
       - script:
           name: "script2"
           file: "show.sh"
@@ -106,6 +128,7 @@ execution:
         - packages: "userpackages"
         - script: "script1"
   - script: "script1"
+
 ```
 
 
@@ -167,5 +190,9 @@ BOOTSTRAP_PACKAGES:
   - vim
   - dialog
   - grub
+# an array of kernels to be installed on the system
+# eg you can do both linux and linux-lts or something
+LINUX:
+  - linux
 
 ```
