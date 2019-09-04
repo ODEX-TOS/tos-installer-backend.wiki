@@ -3,7 +3,6 @@
 
 ## Model
 * [Syntax](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Model)
-
 * [Disk](https://github.com/ODEX-TOS/tos-installer-backend/wiki/diskModel)
 * [Partition](https://github.com/ODEX-TOS/tos-installer-backend/wiki/PartitionModel)
 * [LogicVolume](https://github.com/ODEX-TOS/tos-installer-backend/wiki/logicVolumeModel)
@@ -17,6 +16,7 @@
 ## Execution steps
 * [Syntax](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Execution)
 * [Partition table](https://github.com/ODEX-TOS/tos-installer-backend/wiki/partitiontable)
+* [Formatting](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Formatstep)
 
 ## config
 * [General](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Config)
