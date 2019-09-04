@@ -23,6 +23,7 @@
 * [Script](https://github.com/ODEX-TOS/tos-installer-backend/wiki/scriptStep)
 * [Network](https://github.com/ODEX-TOS/tos-installer-backend/wiki/networkStep)
 * [System](https://github.com/ODEX-TOS/tos-installer-backend/wiki/systemsetupStep)
+* [User](https://github.com/ODEX-TOS/tos-installer-backend/wiki/createUserStep)
 
 ## config
 * [General](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Config)
