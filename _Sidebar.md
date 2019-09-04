@@ -4,6 +4,16 @@
 ## Model
 * [Syntax](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Model)
 
+* [Disk](https://github.com/ODEX-TOS/tos-installer-backend/wiki/diskModel)
+* [Partition](https://github.com/ODEX-TOS/tos-installer-backend/wiki/PartitionModel)
+* [LogicVolume](https://github.com/ODEX-TOS/tos-installer-backend/wiki/logicVolumeModel)
+* [Script](https://github.com/ODEX-TOS/tos-installer-backend/wiki/ScriptModel)
+* [Package](https://github.com/ODEX-TOS/tos-installer-backend/wiki/packageModel)
+* [System](https://github.com/ODEX-TOS/tos-installer-backend/wiki/system)
+* [Network](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Network)
+* [Chroot](https://github.com/ODEX-TOS/tos-installer-backend/wiki/chrootModel)
+* [User](https://github.com/ODEX-TOS/tos-installer-backend/wiki/userModel)
+
 ## Execution steps
 * [Syntax](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Execution)
 * [Partition table](https://github.com/ODEX-TOS/tos-installer-backend/wiki/partitiontable)
