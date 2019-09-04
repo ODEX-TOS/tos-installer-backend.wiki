@@ -25,6 +25,7 @@
 * [System](https://github.com/ODEX-TOS/tos-installer-backend/wiki/systemsetupStep)
 * [User](https://github.com/ODEX-TOS/tos-installer-backend/wiki/createUserStep)
 * [Bootloader](https://github.com/ODEX-TOS/tos-installer-backend/wiki/bootloaderStep)
+* [Packages](https://github.com/ODEX-TOS/tos-installer-backend/wiki/packageStep)
 
 ## config
 * [General](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Config)
