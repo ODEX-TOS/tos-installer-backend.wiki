@@ -10,3 +10,5 @@ models:
 execution:
  - systemsetup: # configure the base system with the above information
 ```
+
+> Creating a systemsetup should be happening in a chrooted environment since you want your new system settings there
