@@ -21,6 +21,7 @@
 * [Bootstrap](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Bootstrapstep)
 * [Fstab](https://github.com/ODEX-TOS/tos-installer-backend/wiki/fstabStep)
 * [Script](https://github.com/ODEX-TOS/tos-installer-backend/wiki/scriptStep)
+* [Network](https://github.com/ODEX-TOS/tos-installer-backend/wiki/networkStep)
 
 ## config
 * [General](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Config)
