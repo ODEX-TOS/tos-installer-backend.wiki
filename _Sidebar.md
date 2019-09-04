@@ -19,6 +19,7 @@
 * [Formatting](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Formatstep)
 * [Mounting](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Mountstep)
 * [Bootstrap](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Bootstrapstep)
+* [Fstab](https://github.com/ODEX-TOS/tos-installer-backend/wiki/fstabStep)
 
 ## config
 * [General](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Config)
