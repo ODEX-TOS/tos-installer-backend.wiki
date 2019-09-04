@@ -195,6 +195,7 @@ models:
           device: "/dev/sda" # can also be /dev/disk/by-uuid or a command in the form $(command here)
           size: "499G"
           gpt: true # is the partitiontable gpt or msdos (by default gpt if not set)
+          table: true # by default a new partitiontable is generated. If set to false an exisiting partitiontable will be altered
           partitions:
             - partition:
                # partition model here
@@ -208,6 +209,7 @@ The `device` option should be a file-path pointing to the disk object. It can be
 optional parameter `gpt` is a boolean that defines if your disk's partitiontable is `EFI` or `MBR` if gpt is `True` it is a EFI partitiontable otherwise it is `MBR`
 If this option is not provided it defaults to `EFI`
 `size` is an optional parameter that tells us the size of a disk. It can be in bytes or in human readable format eg `K,M,G,T,P`
+`table` is a Boolean telling us if we need to generate a new partitiontable or alter an exisiting one. By default we generate a brand new table 
 The last parameter is an array of `partitions` it should at least contain 2 partitions one for `boot` and on for the `root` filesystem.
 
 ### partition
@@ -241,6 +243,23 @@ filesystem can be one of the following:
 
 The start and end section of the partition are as parted describes the start/end of a partition. It can be in human readable format or in percentage
 
+You can also resize a partition (only use this is your are altering an existing partitiontable) If you generate a new table you can't "resize" something
+
+```yaml
+models:
+ - disks:
+   - disk:
+      - partition:
+                name: "efi" 
+                mount: "/boot/efi" 
+                filesystem: "fat32" 
+                resize: true
+                size: "100GB"
+```
+
+In the yaml above you can see that we don't need the `start` and the `stop` location. That is because we are altering an existing partition (because resize is true) and we can get the information from there.
+When resizing an existing partition you need to specify the new size. This accepts the same syntax as a `start or end` block
+
 The following is an example of optional options
 ```yaml
 models:
@@ -254,6 +273,9 @@ models:
                 filesystem: "luks"
                 start: "8GiB"
                 end: "100%"
+                resize: true # only use this if altering an exisiting partition
+                size: "100GB" # size must be specified if resizing and start,end are ignored
+                offset: 8
                 encrypted: True
                 password: "your_password"
                 logicvolumes:
@@ -265,6 +287,8 @@ If you use encryption these are the things you must do
 * a encryption password must be provided
 * filesystem must be luks
 * you must have logicvolumes setup
+
+`offset` is a special parameter of a partition. This is the offset in a partitiontable. by default we calculate the value as the index of the array of partitions you have provided in the model. However when altering a partitiontable the generated value can be wrong. Thus you can specify your own offset this way we don't override existing partitions on a partitiontable
 
 ### logic volumes
 A logic volume is a "subpartition" so to speak.
