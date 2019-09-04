@@ -12,4 +12,16 @@ execution:
         - bar
 ```
 
-Lets look at all steps in detail
+## Execution steps
+* [Partition table](https://github.com/ODEX-TOS/tos-installer-backend/wiki/partitiontable)
+* [Formatting](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Formatstep)
+* [Mounting](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Mountstep)
+* [Bootstrap](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Bootstrapstep)
+* [Fstab](https://github.com/ODEX-TOS/tos-installer-backend/wiki/fstabStep)
+* [Script](https://github.com/ODEX-TOS/tos-installer-backend/wiki/scriptStep)
+* [Network](https://github.com/ODEX-TOS/tos-installer-backend/wiki/networkStep)
+* [System](https://github.com/ODEX-TOS/tos-installer-backend/wiki/systemsetupStep)
+* [User](https://github.com/ODEX-TOS/tos-installer-backend/wiki/createUserStep)
+* [Bootloader](https://github.com/ODEX-TOS/tos-installer-backend/wiki/bootloaderStep)
+* [Packages](https://github.com/ODEX-TOS/tos-installer-backend/wiki/packageStep)
+* [Chroot](https://github.com/ODEX-TOS/tos-installer-backend/wiki/chrootStep)
