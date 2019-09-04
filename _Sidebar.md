@@ -17,6 +17,7 @@
 * [Syntax](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Execution)
 * [Partition table](https://github.com/ODEX-TOS/tos-installer-backend/wiki/partitiontable)
 * [Formatting](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Formatstep)
+* [Mounting](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Mountstep)
 
 ## config
 * [General](https://github.com/ODEX-TOS/tos-installer-backend/wiki/Config)
