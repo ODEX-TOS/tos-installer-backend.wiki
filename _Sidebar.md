@@ -1,3 +1,5 @@
+<img src="https://tos.pbfp.xyz/images/logo.svg" style="width: 100%" />
+
 ## general
 * [Home](https://github.com/ODEX-TOS/tos-installer-backend/wiki)
 
